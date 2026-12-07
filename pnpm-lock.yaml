@@ -12,8 +12,8 @@ importers:
         specifier: 0.1.1
         version: 0.1.1
       '@miorin/dsh-collapsed-sidebar-status':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: link:../dsh-collapsed-sidebar-status
+        version: link:../dsh-collapsed-sidebar-status
       '@miorin/dsh-session-draft':
         specifier: 0.1.1
         version: 0.1.1
@@ -21,15 +21,15 @@ importers:
         specifier: 0.1.0
         version: 0.1.0
       '@miorin/dsh-watched-sessions':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: link:../dsh-watched-sessions
+        version: link:../dsh-watched-sessions
     devDependencies:
       '@deepseek-ai/cordis':
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 4.2.0-alpha.3
+        version: 4.2.0-alpha.3
       '@deepseek-ai/dsh-client-ui-primitives':
-        specifier: 0.2.2-rc.5
-        version: 0.2.2-rc.5(@deepseek-ai/cordis@4.1.0)
+        specifier: 0.2.3-alpha.4
+        version: 0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)
       '@miorin/dsh-aggregate':
         specifier: 0.1.0
         version: 0.1.0
@@ -45,25 +45,25 @@ importers:
 
 packages:
 
-  '@deepseek-ai/cordis@4.1.0':
-    resolution: {integrity: sha512-CJrjNyBkKn1SfvBQUcgFYKFnLjS+uKrhdMsbHU60xabvi12d+xQ+IQSNlME5Z+B+4Zi6n4BDknKY94tEPeo47w==}
+  '@deepseek-ai/cordis@4.2.0-alpha.3':
+    resolution: {integrity: sha512-ouJHIPn844K9kHUsqy48NDlzdHjZtX+tOrqUkPVcNwo5MJ/p7K495Mc3/W3w491TlUlDKl42oFUoq4ykERnKnw==}
     hasBin: true
     peerDependencies:
-      '@deepseek-ai/cordis-plugin-include': ~1.1.0
-      '@deepseek-ai/cordis-plugin-loader': ~1.1.0
+      '@deepseek-ai/cordis-plugin-include': ~1.2.0-alpha.3
+      '@deepseek-ai/cordis-plugin-loader': ~1.2.0-alpha.3
     peerDependenciesMeta:
       '@deepseek-ai/cordis-plugin-include':
         optional: true
       '@deepseek-ai/cordis-plugin-loader':
         optional: true
 
-  '@deepseek-ai/cosmokit@1.9.0':
-    resolution: {integrity: sha512-5O1S53mZiJyZYcvxxD0Qv1EY7qFPSxbGyD8CbVK6gw7W9FvcXZj2YIX1ZkOqyQQ3Xt2rFkZDHJv0+V3Zmmp8CA==}
+  '@deepseek-ai/cosmokit@1.10.0-alpha.3':
+    resolution: {integrity: sha512-QA2nUuwjTq+K5898sZ3N3xSyxXRX2Skr00saAKTpFF9Vk0WlT5xD8TxntW5Ic2LY1jm7kovfqwG6kEiwy8/kDA==}
 
-  '@deepseek-ai/dsh-client-ui-primitives@0.2.2-rc.5':
-    resolution: {integrity: sha512-CYkAH9V1FrwDQbxXrWsIlPoqUQB+vWRlfaOb3s297XhYE806XMaAzuC/3gdJp4sfNxLb0c4fx43K07YBtJUDDw==}
+  '@deepseek-ai/dsh-client-ui-primitives@0.2.3-alpha.4':
+    resolution: {integrity: sha512-wKT/QrJ+z9NDk3bVqnAo9nH/yr5GnodlQikV8HeTFz6kc+4vms48kYI/zEgcIS8c6jInIm8nNEoCoudN5PHS5Q==}
     peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
+      '@deepseek-ai/cordis': ~4.2.0-alpha.3
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -230,20 +230,12 @@ packages:
     resolution: {integrity: sha512-3cOGAKZeA+YMKCNdJEgTqGJDg/hEEqFqGoBnRs9+iLu0JWRG2Yt1/XnIEW82l8CCfIfue448kdCg4Wv6gXkTWw==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-collapsed-sidebar-status@0.1.0':
-    resolution: {integrity: sha512-p1wT5odBy2Sbt58q9dZzoW/a9CL7qtug30IOqQ8631+peHNLToK7siBMuWIxEdj6tjcOhr99Ma888dPSY+Jb3Q==}
-    engines: {dsh: '>=0.2.2-rc.5'}
-
   '@miorin/dsh-session-draft@0.1.1':
     resolution: {integrity: sha512-PuPAzPY4S36700mxa1h003BzwPsFoHSbtq9+i7J5HDDPCeNYQo44aPZdv9DvNvCLvKd+YKlRQXobfo/41zmbJw==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
   '@miorin/dsh-session-list-toggle@0.1.0':
     resolution: {integrity: sha512-1Ric83IcnKc+mNY804znIchbfqDNHlAtGB8/v4Z2qk/EU5qm6524ks1ot2SAvmhHFds3k/CVqzZRaL87nTFw8g==}
-    engines: {dsh: '>=0.2.2-rc.5'}
-
-  '@miorin/dsh-watched-sessions@0.1.3':
-    resolution: {integrity: sha512-XBId18GaKPBwpCMTN/KGu2Pl35nuQe4kf2xCsAxD6P2/KDv6UzSz99hSE1i8WWeFQfDqq38Dzkl/wgv8aA//4A==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
   '@standard-schema/spec@1.1.0':
@@ -267,16 +259,16 @@ packages:
 
 snapshots:
 
-  '@deepseek-ai/cordis@4.1.0':
+  '@deepseek-ai/cordis@4.2.0-alpha.3':
     dependencies:
-      '@deepseek-ai/cosmokit': 1.9.0
+      '@deepseek-ai/cosmokit': 1.10.0-alpha.3
       '@standard-schema/spec': 1.1.0
 
-  '@deepseek-ai/cosmokit@1.9.0': {}
+  '@deepseek-ai/cosmokit@1.10.0-alpha.3': {}
 
-  '@deepseek-ai/dsh-client-ui-primitives@0.2.2-rc.5(@deepseek-ai/cordis@4.1.0)':
+  '@deepseek-ai/dsh-client-ui-primitives@0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)':
     dependencies:
-      '@deepseek-ai/cordis': 4.1.0
+      '@deepseek-ai/cordis': 4.2.0-alpha.3
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -360,13 +352,9 @@ snapshots:
 
   '@miorin/dsh-background-jobs-sidebar@0.1.1': {}
 
-  '@miorin/dsh-collapsed-sidebar-status@0.1.0': {}
-
   '@miorin/dsh-session-draft@0.1.1': {}
 
   '@miorin/dsh-session-list-toggle@0.1.0': {}
-
-  '@miorin/dsh-watched-sessions@0.1.3': {}
 
   '@standard-schema/spec@1.1.0': {}
 
