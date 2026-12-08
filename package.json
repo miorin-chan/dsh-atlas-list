@@ -97,11 +97,11 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-session-draft": "0.1.1",
-    "@miorin/dsh-watched-sessions": "0.1.3",
-    "@miorin/dsh-background-jobs-sidebar": "0.1.1",
-    "@miorin/dsh-session-list-toggle": "0.1.0",
-    "@miorin/dsh-collapsed-sidebar-status": "0.1.0"
+    "@miorin/dsh-session-draft": "0.1.2",
+    "@miorin/dsh-watched-sessions": "0.1.4",
+    "@miorin/dsh-background-jobs-sidebar": "0.1.2",
+    "@miorin/dsh-session-list-toggle": "0.1.1",
+    "@miorin/dsh-collapsed-sidebar-status": "0.1.1"
   },
   "homepage": "https://github.com/miorin-chan/dsh-atlas-list#readme",
   "bugs": {
