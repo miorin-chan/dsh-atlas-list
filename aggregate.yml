@@ -1,10 +1,10 @@
 name: '@miorin/dsh-atlas-list'
-version: 0.1.0
+version: 0.1.1
 private: false
 description: 'Switch sidebar list views, mark drafts, keep watched sessions visible, see active jobs, and check collapsed sidebar session counts.'
 license: MIT
 engines:
-  dsh: '>=0.2.2-rc.5'
+  dsh: '>=0.2.2-rc.5 <0.2.3-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-session-list-toggle'
