@@ -36,10 +36,18 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   assert.deepEqual(manifest.dsh.bundle, { patch: './cordis.patch.yml' })
   assert.equal(manifest.dsh.aggregate.version, 1)
   assert.equal(manifest.dsh.aggregate.runtimeRowId, 'dsh-atlas-list')
+  assert.deepEqual(manifest.dsh.aggregate.plugins, [
+    '@miorin/dsh-session-list-toggle', '@miorin/dsh-session-draft', '@miorin/dsh-session-workspace-label',
+    '@miorin/dsh-watched-sessions', '@miorin/dsh-background-jobs-sidebar', '@miorin/dsh-collapsed-sidebar-status',
+  ])
+  assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-session-workspace-label'], true)
 
   const rows = parseInsertRows(await read(manifest.dsh.bundle.patch))
   assert.ok(rows.length >= manifest.dsh.aggregate.plugins.length + 1)
   assert.equal(new Set(rows.map(row => row.id)).size, rows.length)
+  assert.deepEqual(rows.find(row => row.id === 'dsh-session-workspace-label'), {
+    id: 'dsh-session-workspace-label', name: '@miorin/dsh-session-workspace-label',
+  })
   assert.deepEqual(rows.at(-1), { id: 'dsh-atlas-list', name: '@miorin/dsh-atlas-list' })
   const memberNames = rows.slice(0, -1).map(row => row.name.split('/').slice(0, 2).join('/'))
   const deduped = memberNames.filter((name, index) => index === 0 || memberNames[index - 1] !== name)

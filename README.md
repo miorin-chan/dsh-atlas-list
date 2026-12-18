@@ -2,8 +2,9 @@
 
 [简体中文](README.zh.md)
 
-Switch sidebar list views, spot unsent drafts, and keep watched sessions at the top.
+Switch sidebar views, spot unsent drafts, show workspace names below session titles
+in the flat list, and keep watched sessions at the top.
 See active jobs across sessions and check collapsed-sidebar session status counts.
-Each feature has its own switch.
+All six members have independent switches.
 
 [Full documentation](docs/README.md#usage)

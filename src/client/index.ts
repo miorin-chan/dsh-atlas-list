@@ -6,6 +6,7 @@ const runtime = createAggregateClient({
   members: [
     "@miorin/dsh-session-list-toggle",
     "@miorin/dsh-session-draft",
+    "@miorin/dsh-session-workspace-label",
     "@miorin/dsh-watched-sessions",
     "@miorin/dsh-background-jobs-sidebar",
     "@miorin/dsh-collapsed-sidebar-status",
@@ -13,6 +14,7 @@ const runtime = createAggregateClient({
   defaults: {
     "@miorin/dsh-session-list-toggle": true,
     "@miorin/dsh-session-draft": true,
+    "@miorin/dsh-session-workspace-label": true,
     "@miorin/dsh-watched-sessions": true,
     "@miorin/dsh-background-jobs-sidebar": true,
     "@miorin/dsh-collapsed-sidebar-status": true,

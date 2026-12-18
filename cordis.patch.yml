@@ -8,6 +8,9 @@
     # @miorin/dsh-session-draft
     - id: dsh-session-draft
       name: '@miorin/dsh-session-draft'
+    # @miorin/dsh-session-workspace-label
+    - id: dsh-session-workspace-label
+      name: '@miorin/dsh-session-workspace-label'
     # @miorin/dsh-watched-sessions
     - id: dsh-watched-sessions
       name: '@miorin/dsh-watched-sessions'

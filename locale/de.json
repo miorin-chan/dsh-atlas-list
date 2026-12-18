@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Listen",
-    "description": "Wechsle die Listenansicht, erkenne ungesendete Entwürfe, behalte beobachtete Sitzungen im Blick, sieh laufende Aufgaben und prüfe Statuszähler bei eingeklappter Seitenleiste.",
+    "description": "Wechsle die Listenansicht, erkenne Entwürfe, zeige den Arbeitsbereich unter dem Sitzungstitel und behalte beobachtete Sitzungen im Blick. Prüfe laufende Aufgaben und Statuszähler bei eingeklappter Seitenleiste.",
     "detail": "docs/DETAIL.de.md"
   }
 }

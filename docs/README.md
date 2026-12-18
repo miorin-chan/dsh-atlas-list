@@ -10,6 +10,9 @@
 - [会话草稿](../../dsh-session-draft/README.zh.md)。
   有未发送草稿的空闲会话旁会显示铅笔。
   启用三态切换后，这些会话也会出现在「需关注」视图中。
+- [会话工作区副标题](../../dsh-session-workspace-label/README.zh.md)。
+  在 **视图选项 → 分组方式 → 单列表** 下，标题下方显示工作区和时间，悬停可看全名。
+  关闭成员即可恢复单行。三态切换和常驻会话可分别启停。
 - [常驻会话](../../dsh-watched-sessions/README.zh.md)。
   把会话拖到列表顶部的常驻区，可重新排序或只看需关注的会话。
 - [后台任务侧栏](../../dsh-background-jobs-sidebar/README.zh.md)。
@@ -20,13 +23,13 @@
 
 ## 兼容条件
 
-需要 DeepSeek Harness `0.2.2-rc.5` 的 Web 客户端，桌面版也适用。
+适用于 DeepSeek Harness `0.3.0` 的 Web 客户端与桌面版。
 本地构建需要 Node.js 22.18 或更新版本。
 
 ## 安装
 
 在[聚合清单](../aggregate.yml)中查看使用 `link:` 的成员。
-在各成员的源码目录运行 `npm ci`，再在聚合包目录运行 `pnpm install --frozen-lockfile`。
+在这些成员的源码目录依次运行 `pnpm install --frozen-lockfile`，再在聚合包目录运行同一命令。
 
 在 **插件 → 添加插件** 中选择 `dsh-atlas-list` 目录。
 每个成员在「列表模块化改良计划」详情页都有独立开关。
@@ -37,13 +40,32 @@
 修改后运行 `npm test` 重新生成，运行 `npm run check` 核对生成结果。
 发布前用 `npm run prepublishOnly` 检查成员的固定 npm 版本。
 
+## 会话工作区副标题验证
+
+2026-12-18 在 DeepSeek Harness `0.3.0-rc.4` 桌面版操作三个成员开关，测量普通单列表中的会话行。
+三态切换和常驻会话的四种组合均分别检查了副标题的开启与关闭。
+
+| 三态切换 | 常驻会话 | 副标题开启 | 副标题关闭 |
+| --- | --- | --- | --- |
+| 关 | 关 | 双行，46 px | 单行，32 px |
+| 开 | 关 | 双行，46 px | 单行，32 px |
+| 关 | 开 | 双行，46 px | 单行，32 px |
+| 开 | 开 | 双行，46 px | 单行，32 px |
+
+两个浏览区的悬停卡片均能显示工作区全名。悬停操作出现在标题旁，第二行保留工作区与时间。
+按工作区、按工作区树分组和顶部常驻区的会话行均为 32 px，搜索结果保持原生的 48 px 布局。
+一次性 Web 配置另行核对了八种组合、整包停用与恢复，以及副标题单独安装与移除。
+
 ## Usage
 
-- [Sidebar list toggle](../../dsh-session-list-toggle/README.md).
+- [Three sidebar list modes](../../dsh-session-list-toggle/README.md).
   Select the list heading or its arrow to cycle through **All**, **Collapsed**, and **Needs attention**.
 - [Session drafts](../../dsh-session-draft/README.md).
   A pencil marks idle sessions with unsent drafts.
   The sidebar list toggle keeps those sessions visible in **Needs attention**.
+- [Session workspace subtitle](../../dsh-session-workspace-label/README.md).
+  Choose **View options → Group by → In one list** to see workspace names and times below session titles.
+  Hover for the full name. Turn off this member to restore single-line rows in either sidebar browser.
 - [Watched sessions](../../dsh-watched-sessions/README.md).
   Drag a session to the watched section at the top, where you can reorder sessions or filter
   for those needing attention.
@@ -56,8 +78,8 @@
 
 ## Compatibility and installation
 
-Requires the Web client on DeepSeek Harness `0.2.2-rc.5`, including Desktop.
-With Node.js 22.18 or newer, run `npm ci` in each checkout listed with `link:`
-in the [aggregate manifest](../aggregate.yml).
-Run `pnpm install --frozen-lockfile` in the bundle directory, then select that directory in **Plugins → Add plugin**.
+For DeepSeek Harness `0.3.0` on Desktop or Web, use Node.js 22.18 or newer.
+Run `pnpm install --frozen-lockfile` in each checkout listed with `link:` in the [aggregate manifest](../aggregate.yml),
+then run the same command in the bundle directory.
+Select the bundle directory in **Plugins → Add plugin**.
 Each feature has its own switch in the bundle details.
