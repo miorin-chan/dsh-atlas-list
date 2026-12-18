@@ -5,14 +5,17 @@
 
 ## 使用
 
-- [左侧栏列表三态切换](../../dsh-session-list-toggle/README.zh.md)。
+在详情页点击已启用的成员名，可分别设置会话列表和常驻会话的**默认视图**，以及后台任务是否**默认展开**。
+这些选择在下次打开或刷新页面时生效。
+
+- [会话列表视图](../../dsh-session-list-toggle/README.zh.md)。
   点击列表标题或箭头，在「全部」「收起」和「需关注」之间切换。
 - [会话草稿](../../dsh-session-draft/README.zh.md)。
   有未发送草稿的空闲会话旁会显示铅笔。
-  启用三态切换后，这些会话也会出现在「需关注」视图中。
+  启用「会话列表视图」后，这些会话也会出现在「需关注」视图中。
 - [会话工作区副标题](../../dsh-session-workspace-label/README.zh.md)。
   在 **视图选项 → 分组方式 → 单列表** 下，标题下方显示工作区和时间，悬停可看全名。
-  关闭成员即可恢复单行。三态切换和常驻会话可分别启停。
+  关闭成员即可恢复单行。会话列表视图和常驻会话可分别启停。
 - [常驻会话](../../dsh-watched-sessions/README.zh.md)。
   把会话拖到列表顶部的常驻区，可重新排序或只看需关注的会话。
 - [后台任务侧栏](../../dsh-background-jobs-sidebar/README.zh.md)。
@@ -57,6 +60,10 @@
 一次性 Web 配置另行核对了八种组合、整包停用与恢复，以及副标题单独安装与移除。
 
 ## Usage
+
+Select each enabled member on the detail page to choose the default views for the session list
+and watched sessions, and whether background jobs start expanded.
+Choices apply when you next open or reload the page.
 
 - [Three sidebar list modes](../../dsh-session-list-toggle/README.md).
   Select the list heading or its arrow to cycle through **All**, **Collapsed**, and **Needs attention**.
