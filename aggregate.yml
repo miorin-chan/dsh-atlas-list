@@ -19,11 +19,14 @@ plugins:
   - name: '@miorin/dsh-watched-sessions'
     spec: 0.1.7
     enabled: true
+  - name: '@miorin/dsh-activity-hub'
+    spec: link:../dsh-activity-hub
+    enabled: true
   - name: '@miorin/dsh-approval-inbox'
-    spec: 0.1.0
+    spec: link:../dsh-approval-inbox
     enabled: true
   - name: '@miorin/dsh-background-jobs-sidebar'
-    spec: 0.1.5
+    spec: link:../dsh-background-jobs-sidebar
     enabled: true
   - name: '@miorin/dsh-collapsed-sidebar-status'
     spec: 0.1.3

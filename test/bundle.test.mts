@@ -38,15 +38,19 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   assert.equal(manifest.dsh.aggregate.runtimeRowId, 'dsh-atlas-list')
   assert.deepEqual(manifest.dsh.aggregate.plugins, [
     '@miorin/dsh-session-list-toggle', '@miorin/dsh-session-draft', '@miorin/dsh-session-workspace-label',
-    '@miorin/dsh-watched-sessions', '@miorin/dsh-approval-inbox', '@miorin/dsh-background-jobs-sidebar',
-    '@miorin/dsh-collapsed-sidebar-status',
+    '@miorin/dsh-watched-sessions', '@miorin/dsh-activity-hub', '@miorin/dsh-approval-inbox',
+    '@miorin/dsh-background-jobs-sidebar', '@miorin/dsh-collapsed-sidebar-status',
   ])
   assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-session-workspace-label'], true)
+  assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-activity-hub'], true)
   assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-approval-inbox'], true)
 
   const rows = parseInsertRows(await read(manifest.dsh.bundle.patch))
   assert.ok(rows.length >= manifest.dsh.aggregate.plugins.length + 1)
   assert.equal(new Set(rows.map(row => row.id)).size, rows.length)
+  assert.deepEqual(rows.filter(row => row.name === '@miorin/dsh-activity-hub'), [
+    { id: 'dsh-activity-hub', name: '@miorin/dsh-activity-hub' },
+  ])
   assert.deepEqual(rows.filter(row => row.name === '@miorin/dsh-approval-inbox'), [
     { id: 'dsh-approval-inbox', name: '@miorin/dsh-approval-inbox' },
   ])

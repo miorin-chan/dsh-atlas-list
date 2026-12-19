@@ -5,7 +5,7 @@
 
 ## 使用
 
-在详情页点击已启用的成员名，可分别设置会话列表和常驻会话的**默认视图**，以及后台任务是否**默认展开**。
+在详情页点击已启用的成员名，可分别设置会话列表和常驻会话的**默认视图**，以及侧栏中控台的**无内容时隐藏**与**默认展开**。
 这些选择在下次打开或刷新页面时生效。
 
 - [会话列表视图](../../dsh-session-list-toggle/README.zh.md)。
@@ -18,11 +18,14 @@
   关闭成员即可恢复单行。会话列表视图和常驻会话可分别启停。
 - [常驻会话](../../dsh-watched-sessions/README.zh.md)。
   把会话拖到列表顶部的常驻区，可重新排序或只看需关注的会话。
+- [侧栏中控台](../../dsh-activity-hub/README.zh.md)。
+  在侧栏底部提供统一平铺列表与收起态汇总入口，支持无内容自动隐藏、默认展开与高度自适应，
+  接收审批、后台任务与外部服务提案等采集源。
 - [侧栏待审批](../../dsh-approval-inbox/README.zh.md)。
-  在侧栏下方逐条核对工具请求，拒绝、允许一次或按 Esc 留待稍后。
+  接入侧栏中控台逐条核对工具请求，拒绝、允许一次或按 Esc 留待稍后。
   停用该成员可恢复原生审批卡。在同一配置中只启用一种安装方式，避免再装独立包。
 - [后台任务侧栏](../../dsh-background-jobs-sidebar/README.zh.md)。
-  在账号控件上方查看运行中的任务，点击有归属会话的任务即可打开对话。
+  将所有会话与共享任务中仍在运行的后台任务推送到侧栏中控台，点击有归属会话的任务即可打开对话。
 - [合起侧栏会话状态](../../dsh-collapsed-sidebar-status/README.zh.md)。
   左侧栏合上时，在展开按钮旁显示运行中、待处理、已完成和置顶对话计数，支持在详情页开关与排序；
   同时启用 Mod+K 插件时可切换为直接打开该切换器。
@@ -72,7 +75,7 @@
 ## Usage
 
 Select each enabled member on the detail page to choose the default views for the session list
-and watched sessions, and whether background jobs start expanded.
+and watched sessions, and Activity hub auto-hide or default expansion.
 Choices apply when you next open or reload the page.
 
 - [Three sidebar list modes](../../dsh-session-list-toggle/README.md).
@@ -86,12 +89,16 @@ Choices apply when you next open or reload the page.
 - [Watched sessions](../../dsh-watched-sessions/README.md).
   Drag a session to the watched section at the top, where you can reorder sessions or filter
   for those needing attention.
+- [Activity hub](../../dsh-activity-hub/README.md).
+  Unifies approvals, background jobs, and registered activity sources into one flat sidebar section
+  with auto-hide and adaptive height.
 - [Approval inbox](../../dsh-approval-inbox/README.md).
-  Review requests in the sidebar. Reject, allow once, or press Escape to decide later.
+  Publishes pending tool approvals into Activity hub.
+  Reject, allow once, or press Escape to decide later.
   Disable this member to restore native approval cards.
   Avoid installing the standalone bundle in the same profile.
 - [Background jobs sidebar](../../dsh-background-jobs-sidebar/README.md).
-  See active jobs above the account control.
+  Streams active jobs into Activity hub.
   Select a job linked to a session to open its conversation.
 - [Collapsed sidebar status](../../dsh-collapsed-sidebar-status/README.md).
   Show running, waiting, completed, and pinned session counts beside the collapsed sidebar controls

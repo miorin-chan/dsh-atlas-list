@@ -8,12 +8,15 @@ importers:
 
   .:
     dependencies:
+      '@miorin/dsh-activity-hub':
+        specifier: link:../dsh-activity-hub
+        version: link:../dsh-activity-hub
       '@miorin/dsh-approval-inbox':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: link:../dsh-approval-inbox
+        version: link:../dsh-approval-inbox
       '@miorin/dsh-background-jobs-sidebar':
-        specifier: 0.1.5
-        version: 0.1.5
+        specifier: link:../dsh-background-jobs-sidebar
+        version: link:../dsh-background-jobs-sidebar
       '@miorin/dsh-collapsed-sidebar-status':
         specifier: 0.1.3
         version: 0.1.3
@@ -232,14 +235,6 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-approval-inbox@0.1.0':
-    resolution: {integrity: sha512-KJWAasJjF5QH3Lx+/OZs0SvnM8qbktIMxQraUYkS9nTMMD+tuTs0VhQu38cxWbXvgX9Bd4B2HxkGOfGRb0UUNQ==}
-    engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
-
-  '@miorin/dsh-background-jobs-sidebar@0.1.5':
-    resolution: {integrity: sha512-jocTQP/YpgG+xaYnIxY+aoK6LPh5k6ql1zZAUPHmvuHcwJoOAXfqQnUeEzb8r42Zz2Pb0IIwMLxZYq1dZKNSUw==}
-    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
-
   '@miorin/dsh-collapsed-sidebar-status@0.1.3':
     resolution: {integrity: sha512-9Dp7Kk2W15h7G65z5eHGwhROCggNawHYPjPgPotnnZ1ZVchqxJu09Y+ZCyIRk/5L2Qsd+WTjdY3pCHfoW0iaRQ==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
@@ -371,10 +366,6 @@ snapshots:
     optional: true
 
   '@miorin/dsh-aggregate@0.1.1': {}
-
-  '@miorin/dsh-approval-inbox@0.1.0': {}
-
-  '@miorin/dsh-background-jobs-sidebar@0.1.5': {}
 
   '@miorin/dsh-collapsed-sidebar-status@0.1.3': {}
 
