@@ -25,7 +25,7 @@
   接入侧栏中控台逐条核对工具请求，拒绝、允许一次或按 Esc 留待稍后。
   停用该成员可恢复原生审批卡。在同一配置中只启用一种安装方式，避免再装独立包。
 - [侧栏待答复](../../dsh-question-inbox/README.zh.md)。
-  点击提问或计划审阅，回到来源会话操作原生卡片。
+  点击普通提问打开面板，收起后可从同一请求续答。点击计划审阅回到来源会话操作原生卡片。
   此开关独立于新版「侧栏待审批」。
 - [后台任务侧栏](../../dsh-background-jobs-sidebar/README.zh.md)。
   将所有会话与共享任务中仍在运行的后台任务推送到侧栏中控台，点击有归属会话的任务即可打开对话。
@@ -116,7 +116,8 @@ Choices apply when you next open or reload the page.
   Disable this member to restore native approval cards.
   Avoid installing the standalone bundle in the same profile.
 - [Question inbox](../../dsh-question-inbox/README.md).
-  Open the original session to answer a question or review a plan in its native card.
+  Answer questions in place or resume a draft.
+  Open plan reviews in the original session’s native card.
   This switch works independently of Approval inbox.
 - [Background jobs sidebar](../../dsh-background-jobs-sidebar/README.md).
   Streams active jobs into Activity hub.

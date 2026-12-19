@@ -47,7 +47,7 @@ function fixture(t, provider = current) {
   const native = { answer: () => actions.push('answer'), dismiss: () => actions.push('dismiss') }
   const tool = { ...native, sessionId: 'a', kind: 'approval', key: 'a', callId: 'tool', toolName: 'bash', answerable: true }
   const ask = { ...native, ...store({ closed: false, channel: 'rpc' }), sessionId: 'q', kind: 'question',
-    key: 'q', questions: [{ question: 'Choose' }] }
+    key: 'q', questions: [{ id: 'choice', question: 'Choose' }] }
   const plan = { ...native, ...store({ closed: false, channel: 'waterfall' }), sessionId: 'p', kind: 'plan-review',
     key: 'p', questions: [{ question: 'Review', detail: '# Plan', intent: { kind: 'plan-review' } }] }
   const pending = store(new Map([['a', tool], ['q', ask], ['p', plan]]))
@@ -102,10 +102,13 @@ function fixture(t, provider = current) {
     assert.equal(view()?.attentionKeys.length ?? 0, expected.length)
     assert.equal(Array.from(view()?.rows ?? [], row => row.item.subtitle).sort().join(''), expected)
     const composers = [...slots].filter(s => s.name === 'conversation.composer')
-    assert.equal(composers.length, Number(!!hub && (live.has('approval') || live.has('mixed'))))
-    for (const composer of composers) {
-      for (const card of [ask, plan]) assert.equal(composer.select({ pendingInteraction: card }), null)
-    }
+    const answering = !!hub && provider === current && live.has('question') && !live.has('mixed')
+    const approving = !!hub && (live.has('approval') || live.has('mixed'))
+    assert.equal(composers.length, Number(approving) + Number(answering))
+    const matches = card => composers.filter(c => c.select({ sessionId: card.sessionId, pendingInteraction: card }) === card)
+    assert.equal(matches(ask).length, Number(answering && !ask.getSnapshot().closed))
+    assert.equal(matches(plan).length, 0)
+    assert.equal(matches(tool).length, Number(approving))
     assert.equal(ask.listeners.size, Number(expected.includes('q')))
     assert.equal(plan.listeners.size, Number(expected.includes('p')))
     assert.deepEqual(actions, [])
@@ -116,7 +119,15 @@ function fixture(t, provider = current) {
     }, row.item)
   }
   function open(id: string) {
-    activate(view().rows.find(row => row.item.subtitle === id))
+    const row = view().rows.find(row => row.item.subtitle === id)
+    activate(row)
+    if (id === 'q' && row.sourceId === 'dsh-question-inbox') {
+      assert.equal(row.item.ariaHasPopup, 'dialog')
+      assert.equal(view().keepMounted, true)
+      assert.ok(view().rows.some(next => next.item.subtitle === id && next.item.active))
+      assert.deepEqual(actions, [])
+      return
+    }
     assert.deepEqual(actions.splice(0), ['close', id])
   }
   return { toggle, check, open, activate, pending, tool, ask, plan, view }
@@ -148,6 +159,7 @@ test('replacement and reconnection cannot redirect clicks on a withdrawn card', 
   const oldRow = f.view().rows.find(row => row.item.subtitle === 'q')
   f.ask.publish({ closed: true, channel: 'rpc' })
   f.activate(oldRow)
+  assert.equal(f.view().keepMounted, false)
   f.check('ap')
   const next = { ...f.ask, ...store({ closed: false, channel: 'rpc' }) }
   f.pending.publish(new Map([['q', next]]))
@@ -158,6 +170,7 @@ test('replacement and reconnection cannot redirect clicks on a withdrawn card', 
   assert.equal(next.listeners.size, 0)
   await f.toggle('hub')
   f.activate(oldRow)
+  assert.equal(f.view().keepMounted, false)
   f.open('q')
   f.pending.publish(new Map())
   f.check('')
@@ -194,6 +207,7 @@ if (legacy) {
       await f.toggle('mixed'); f.check('apq')
       f.open('q'); f.open('p')
       await f.toggle('mixed'); f.check('apq')
+      assert.equal(f.view().keepMounted, false)
       await f.toggle('question'); f.check('apq')
       await f.toggle('mixed'); f.check('a')
       await f.toggle('question'); f.check('apq')
