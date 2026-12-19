@@ -20,6 +20,9 @@
     # @miorin/dsh-approval-inbox
     - id: dsh-approval-inbox
       name: '@miorin/dsh-approval-inbox'
+    # @miorin/dsh-question-inbox
+    - id: dsh-question-inbox
+      name: '@miorin/dsh-question-inbox'
     # @miorin/dsh-background-jobs-sidebar
     - id: dsh-background-jobs-sidebar
       name: '@miorin/dsh-background-jobs-sidebar'

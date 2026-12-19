@@ -4,8 +4,8 @@
 
 Switch sidebar views, spot unsent drafts, show workspace names below session titles
 in the flat list, and keep watched sessions at the top.
-Review tool approvals and active jobs in one flat sidebar Activity hub,
-and check session counts when the sidebar is collapsed.
-All eight members have independent switches.
+Use Activity hub to review tool approvals, open questions and plan reviews in their sessions, and track jobs.
+Session counts remain visible when the sidebar is collapsed.
+All nine members have independent switches.
 
 [Full documentation](docs/README.md#usage)

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Listen",
-    "description": "Wechsle die Listenansicht, erkenne Entwürfe, zeige den Arbeitsbereich unter dem Sitzungstitel und behalte beobachtete Sitzungen im Blick. Bearbeite Freigabeanfragen für Tools und prüfe laufende Aufgaben und Statuszähler bei eingeklappter Seitenleiste.",
+    "description": "Wechsle die Listenansicht, erkenne Entwürfe, sieh Arbeitsbereiche und behalte beobachtete Sitzungen im Blick. Prüfe Freigaben, öffne Fragen und Pläne und sieh Aufgaben und Zähler in der eingeklappten Seitenleiste.",
     "detail": "docs/DETAIL.de.md"
   }
 }

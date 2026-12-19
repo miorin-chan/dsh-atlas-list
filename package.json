@@ -3,7 +3,7 @@
   "version": "0.1.4",
   "license": "MIT",
   "type": "module",
-  "description": "Switch sidebar views, show drafts and workspaces, keep watched sessions visible, review tool approvals, and track jobs and session counts.",
+  "description": "Switch sidebar views, show drafts and workspaces, keep watched sessions visible, review approvals, open questions and plan reviews, and track jobs and session counts.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/miorin-chan/dsh-atlas-list.git"
@@ -77,6 +77,7 @@
         "@miorin/dsh-watched-sessions",
         "@miorin/dsh-activity-hub",
         "@miorin/dsh-approval-inbox",
+        "@miorin/dsh-question-inbox",
         "@miorin/dsh-background-jobs-sidebar",
         "@miorin/dsh-collapsed-sidebar-status"
       ],
@@ -87,6 +88,7 @@
         "@miorin/dsh-watched-sessions": true,
         "@miorin/dsh-activity-hub": true,
         "@miorin/dsh-approval-inbox": true,
+        "@miorin/dsh-question-inbox": true,
         "@miorin/dsh-background-jobs-sidebar": true,
         "@miorin/dsh-collapsed-sidebar-status": true
       }
@@ -110,7 +112,8 @@
     "@miorin/dsh-watched-sessions": "0.1.7",
     "@miorin/dsh-session-workspace-label": "0.1.0",
     "@miorin/dsh-approval-inbox": "link:../dsh-approval-inbox",
-    "@miorin/dsh-activity-hub": "link:../dsh-activity-hub"
+    "@miorin/dsh-activity-hub": "link:../dsh-activity-hub",
+    "@miorin/dsh-question-inbox": "link:../dsh-question-inbox"
   },
   "homepage": "https://github.com/miorin-chan/dsh-atlas-list#readme",
   "bugs": {

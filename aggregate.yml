@@ -1,7 +1,7 @@
 name: '@miorin/dsh-atlas-list'
 version: 0.1.4
 private: false
-description: 'Switch sidebar views, show drafts and workspaces, keep watched sessions visible, review tool approvals, and track jobs and session counts.'
+description: 'Switch sidebar views, show drafts and workspaces, keep watched sessions visible, review approvals, open questions and plan reviews, and track jobs and session counts.'
 license: MIT
 engines:
   dsh: '>=0.3.0-rc.4 <0.3.1-0'
@@ -24,6 +24,9 @@ plugins:
     enabled: true
   - name: '@miorin/dsh-approval-inbox'
     spec: link:../dsh-approval-inbox
+    enabled: true
+  - name: '@miorin/dsh-question-inbox'
+    spec: link:../dsh-question-inbox
     enabled: true
   - name: '@miorin/dsh-background-jobs-sidebar'
     spec: link:../dsh-background-jobs-sidebar

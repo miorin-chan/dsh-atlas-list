@@ -24,6 +24,9 @@
 - [侧栏待审批](../../dsh-approval-inbox/README.zh.md)。
   接入侧栏中控台逐条核对工具请求，拒绝、允许一次或按 Esc 留待稍后。
   停用该成员可恢复原生审批卡。在同一配置中只启用一种安装方式，避免再装独立包。
+- [侧栏待答复](../../dsh-question-inbox/README.zh.md)。
+  点击提问或计划审阅，回到来源会话操作原生卡片。
+  此开关独立于新版「侧栏待审批」。
 - [后台任务侧栏](../../dsh-background-jobs-sidebar/README.zh.md)。
   将所有会话与共享任务中仍在运行的后台任务推送到侧栏中控台，点击有归属会话的任务即可打开对话。
 - [合起侧栏会话状态](../../dsh-collapsed-sidebar-status/README.zh.md)。
@@ -37,6 +40,7 @@
 
 ## 安装
 
+先按照[共享交互组件说明](../../../packages/dsh-interaction-ui/README.zh.md)构建审批所需的组件库。
 在[聚合清单](../aggregate.yml)中查看使用 `link:` 的成员。
 在这些成员的源码目录依次运行 `pnpm install --frozen-lockfile`，再在聚合包目录运行同一命令。
 
@@ -48,6 +52,20 @@
 [聚合清单](../aggregate.yml)声明成员及顺序。
 修改后运行 `npm test` 重新生成，运行 `npm run check` 核对生成结果。
 发布前用 `npm run prepublishOnly` 检查成员的固定 npm 版本。
+
+## 独立采集器验证
+
+2026-12-19 使用 Cordis 4.2.1 加载本地构建的中控台、待审批、待答复与拆分前客户端。
+会话、原生卡片、插槽和导航使用测试替身。
+每个会话各有一条待处理请求，记录每次列表更新，检查重复行、计数、原生卡片入口、来源跳转和退订。
+新版三者的 6 种加载顺序、加入旧混合源的 24 种顺序、两种旧中控台回退和两项交接回归共 34 项通过。
+本次未在桌面窗口或真实会话中操作。
+
+默认 `npm test` 检查新版组合。
+复测迁移时，将中控台提交 `80f9cbd`、待审批提交 `5bf119a` 的客户端构建分别保存为 `hub.js`、
+`approval.js`，把 `DSH_INBOX_BASELINE` 指向存放两份构建的目录，再运行 `npm test`。
+旧中控台不支持互斥，独立待答复会提示升级。
+先更新中控台能避免拆分时暂时失去侧栏提问入口。
 
 ## 侧栏待审批验证
 
@@ -97,6 +115,9 @@ Choices apply when you next open or reload the page.
   Reject, allow once, or press Escape to decide later.
   Disable this member to restore native approval cards.
   Avoid installing the standalone bundle in the same profile.
+- [Question inbox](../../dsh-question-inbox/README.md).
+  Open the original session to answer a question or review a plan in its native card.
+  This switch works independently of Approval inbox.
 - [Background jobs sidebar](../../dsh-background-jobs-sidebar/README.md).
   Streams active jobs into Activity hub.
   Select a job linked to a session to open its conversation.
@@ -107,6 +128,7 @@ Choices apply when you next open or reload the page.
 ## Compatibility and installation
 
 For DeepSeek Harness `0.3.0-rc.4` through `0.3.0` on Desktop or Web, use Node.js 22.18 or newer.
+Build the [shared interaction components](../../../packages/dsh-interaction-ui/README.md) first.
 Run `pnpm install --frozen-lockfile` in each checkout listed with `link:` in the [aggregate manifest](../aggregate.yml),
 then run the same command in the bundle directory.
 Select the bundle directory in **Plugins → Add plugin**.
