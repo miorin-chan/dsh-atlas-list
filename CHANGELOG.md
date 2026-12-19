@@ -1,9 +1,12 @@
 # 版本日志
 
-## 待发布
+## 0.1.4 — 2026-12-19
 
-- 收录「侧栏待审批」，默认启用，可单独关闭。
+- 收录「侧栏待审批」（`@miorin/dsh-approval-inbox@0.1.0`）与「会话工作区副标题」
+  （`@miorin/dsh-session-workspace-label@0.1.0`），均默认启用且可单独关闭。
   适用的 DSH 最低版本为 0.3.0-rc.4。
+- 锁定 `@miorin/dsh-session-list-toggle@0.1.4`、
+  `@miorin/dsh-watched-sessions@0.1.7` 与 `@miorin/dsh-background-jobs-sidebar@0.1.5`。
 
 ## 0.1.3 — 2026-12-15
 
