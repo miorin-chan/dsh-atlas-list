@@ -32,6 +32,9 @@
 - [合起侧栏会话状态](../../dsh-collapsed-sidebar-status/README.zh.md)。
   左侧栏合上时，在展开按钮旁显示运行中、待处理、已完成和置顶对话计数，支持在详情页开关与排序；
   同时启用 Mod+K 插件时可切换为直接打开该切换器。
+- [浮鲸传信](../../dsh-whale-post/README.zh.md)（默认关闭）。
+  作为侧栏中控台的可选水面伴生层，在跨会话待审批、待回答等请求到来时让蓝色大肥鱼破水冒头，
+  点击原位展开与中控台一致的交互弹窗，支持切换内置形象、自定义导入图片、水域与水滴音效。
 
 ## 兼容条件
 
@@ -125,6 +128,9 @@ Choices apply when you next open or reload the page.
 - [Collapsed sidebar status](../../dsh-collapsed-sidebar-status/README.md).
   Show running, waiting, completed, and pinned session counts beside the collapsed sidebar controls
   with configurable toggles and order, plus an optional Mod+K switcher trigger.
+- [Whale post](../../dsh-whale-post/README.md) (disabled by default).
+  Optional water-surface companion for Activity hub that surfaces waiting approvals and questions as breaching whales,
+  opening the same native dialogs in place with customizable characters, water zones, and waterdrop cues.
 
 ## Compatibility and installation
 

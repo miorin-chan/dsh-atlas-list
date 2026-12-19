@@ -35,6 +35,9 @@ importers:
       '@miorin/dsh-watched-sessions':
         specifier: 0.1.7
         version: 0.1.7
+      '@miorin/dsh-whale-post':
+        specifier: link:../dsh-whale-post
+        version: link:../dsh-whale-post
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.1

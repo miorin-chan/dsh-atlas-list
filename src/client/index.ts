@@ -13,6 +13,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-question-inbox",
     "@miorin/dsh-background-jobs-sidebar",
     "@miorin/dsh-collapsed-sidebar-status",
+    "@miorin/dsh-whale-post",
   ],
   defaults: {
     "@miorin/dsh-session-list-toggle": true,
@@ -24,6 +25,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-question-inbox": true,
     "@miorin/dsh-background-jobs-sidebar": true,
     "@miorin/dsh-collapsed-sidebar-status": true,
+    "@miorin/dsh-whale-post": false,
   },
 })
 

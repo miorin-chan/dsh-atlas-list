@@ -79,7 +79,8 @@
         "@miorin/dsh-approval-inbox",
         "@miorin/dsh-question-inbox",
         "@miorin/dsh-background-jobs-sidebar",
-        "@miorin/dsh-collapsed-sidebar-status"
+        "@miorin/dsh-collapsed-sidebar-status",
+        "@miorin/dsh-whale-post"
       ],
       "defaults": {
         "@miorin/dsh-session-list-toggle": true,
@@ -90,7 +91,8 @@
         "@miorin/dsh-approval-inbox": true,
         "@miorin/dsh-question-inbox": true,
         "@miorin/dsh-background-jobs-sidebar": true,
-        "@miorin/dsh-collapsed-sidebar-status": true
+        "@miorin/dsh-collapsed-sidebar-status": true,
+        "@miorin/dsh-whale-post": false
       }
     },
     "client": {
@@ -113,7 +115,8 @@
     "@miorin/dsh-session-workspace-label": "0.1.0",
     "@miorin/dsh-approval-inbox": "link:../dsh-approval-inbox",
     "@miorin/dsh-activity-hub": "link:../dsh-activity-hub",
-    "@miorin/dsh-question-inbox": "link:../dsh-question-inbox"
+    "@miorin/dsh-question-inbox": "link:../dsh-question-inbox",
+    "@miorin/dsh-whale-post": "link:../dsh-whale-post"
   },
   "homepage": "https://github.com/miorin-chan/dsh-atlas-list#readme",
   "bugs": {

@@ -29,6 +29,10 @@
     # @miorin/dsh-collapsed-sidebar-status
     - id: dsh-collapsed-sidebar-status
       name: '@miorin/dsh-collapsed-sidebar-status'
+    # @miorin/dsh-whale-post
+    - id: dsh-whale-post
+      name: '@miorin/dsh-whale-post'
+      disabled: true
     # @miorin/dsh-atlas-list (aggregate runtime)
     - id: dsh-atlas-list
       name: "@miorin/dsh-atlas-list"
