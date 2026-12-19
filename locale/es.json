@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan de mejora modular de las listas",
-    "description": "Cambia de vista, identifica borradores, muestra el espacio de trabajo bajo cada título y mantén a la vista las sesiones seguidas. Consulta las tareas activas y los contadores de la barra plegada.",
+    "description": "Cambia de vista, identifica borradores, muestra el espacio de trabajo bajo cada título y mantén a la vista las sesiones seguidas. Revisa las solicitudes de aprobación de herramientas y consulta las tareas activas y los contadores de la barra plegada.",
     "detail": "docs/DETAIL.es.md"
   }
 }

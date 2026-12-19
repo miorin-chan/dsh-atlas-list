@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plano de melhoria modular das listas",
-    "description": "Alterne a visualização, identifique rascunhos, mostre o espaço de trabalho sob cada título e mantenha as sessões acompanhadas à vista. Confira as tarefas ativas e os contadores da barra recolhida.",
+    "description": "Alterne a visualização, identifique rascunhos, mostre o espaço de trabalho sob cada título e mantenha as sessões acompanhadas à vista. Analise as solicitações de aprovação de ferramentas e confira as tarefas ativas e os contadores da barra recolhida.",
     "detail": "docs/DETAIL.pt.md"
   }
 }

@@ -14,6 +14,9 @@
     # @miorin/dsh-watched-sessions
     - id: dsh-watched-sessions
       name: '@miorin/dsh-watched-sessions'
+    # @miorin/dsh-approval-inbox
+    - id: dsh-approval-inbox
+      name: '@miorin/dsh-approval-inbox'
     # @miorin/dsh-background-jobs-sidebar
     - id: dsh-background-jobs-sidebar
       name: '@miorin/dsh-background-jobs-sidebar'

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "List Modular Improvement Plan",
-    "description": "Switch sidebar views, mark drafts, show workspace names below session titles, keep watched sessions visible, and check active jobs and collapsed sidebar counts.",
+    "description": "Switch sidebar views, mark drafts, show workspace names below session titles, keep watched sessions visible, review tool approvals, and check active jobs and collapsed sidebar counts.",
     "detail": "docs/DETAIL.en.md"
   }
 }

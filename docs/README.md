@@ -18,6 +18,9 @@
   关闭成员即可恢复单行。会话列表视图和常驻会话可分别启停。
 - [常驻会话](../../dsh-watched-sessions/README.zh.md)。
   把会话拖到列表顶部的常驻区，可重新排序或只看需关注的会话。
+- [侧栏待审批](../../dsh-approval-inbox/README.zh.md)。
+  在侧栏下方逐条核对工具请求，拒绝、允许一次或按 Esc 留待稍后。
+  停用该成员可恢复原生审批卡。在同一配置中只启用一种安装方式，避免再装独立包。
 - [后台任务侧栏](../../dsh-background-jobs-sidebar/README.zh.md)。
   在账号控件上方查看运行中的任务，点击有归属会话的任务即可打开对话。
 - [合起侧栏会话状态](../../dsh-collapsed-sidebar-status/README.zh.md)。
@@ -26,7 +29,7 @@
 
 ## 兼容条件
 
-适用于 DeepSeek Harness `0.3.0` 的 Web 客户端与桌面版。
+适用于 DeepSeek Harness `0.3.0-rc.4` 至 `0.3.0` 的 Web 客户端与桌面版。
 本地构建需要 Node.js 22.18 或更新版本。
 
 ## 安装
@@ -42,6 +45,13 @@
 [聚合清单](../aggregate.yml)声明成员及顺序。
 修改后运行 `npm test` 重新生成，运行 `npm run check` 核对生成结果。
 发布前用 `npm run prepublishOnly` 检查成员的固定 npm 版本。
+
+## 侧栏待审批验证
+
+2026-12-18 在 DeepSeek Harness `0.3.0-rc.4` 的一次性 Web 配置中装入七成员版本。
+三个会话各有一条模拟审批。分别关闭再开启待审批成员和整个聚合包，列表均从三行变为零行再恢复三行，期间没有产生答复。
+在浅色桌面和深色窄屏检查了待审批与后台任务的顺序、键盘操作和处理反馈。
+桌面配置安装后核对了侧栏和会话标题栏的注册状态，未操作真实审批。
 
 ## 会话工作区副标题验证
 
@@ -76,6 +86,10 @@ Choices apply when you next open or reload the page.
 - [Watched sessions](../../dsh-watched-sessions/README.md).
   Drag a session to the watched section at the top, where you can reorder sessions or filter
   for those needing attention.
+- [Approval inbox](../../dsh-approval-inbox/README.md).
+  Review requests in the sidebar. Reject, allow once, or press Escape to decide later.
+  Disable this member to restore native approval cards.
+  Avoid installing the standalone bundle in the same profile.
 - [Background jobs sidebar](../../dsh-background-jobs-sidebar/README.md).
   See active jobs above the account control.
   Select a job linked to a session to open its conversation.
@@ -85,7 +99,7 @@ Choices apply when you next open or reload the page.
 
 ## Compatibility and installation
 
-For DeepSeek Harness `0.3.0` on Desktop or Web, use Node.js 22.18 or newer.
+For DeepSeek Harness `0.3.0-rc.4` through `0.3.0` on Desktop or Web, use Node.js 22.18 or newer.
 Run `pnpm install --frozen-lockfile` in each checkout listed with `link:` in the [aggregate manifest](../aggregate.yml),
 then run the same command in the bundle directory.
 Select the bundle directory in **Plugins → Add plugin**.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan d’amélioration modulaire des listes",
-    "description": "Changez de vue, repérez les brouillons, affichez l’espace de travail sous chaque titre et gardez les sessions suivies en vue. Consultez les tâches actives et les compteurs de la barre repliée.",
+    "description": "Changez de vue, repérez les brouillons, affichez l’espace de travail sous chaque titre et gardez les sessions suivies en vue. Examinez les demandes d’autorisation des outils et consultez les tâches actives et les compteurs de la barre repliée.",
     "detail": "docs/DETAIL.fr.md"
   }
 }
