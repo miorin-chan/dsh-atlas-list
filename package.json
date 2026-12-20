@@ -112,7 +112,7 @@
     "@miorin/dsh-session-draft": "0.1.4",
     "@miorin/dsh-session-list-toggle": "0.1.4",
     "@miorin/dsh-watched-sessions": "0.1.7",
-    "@miorin/dsh-session-workspace-label": "0.1.0",
+    "@miorin/dsh-session-workspace-label": "link:../dsh-session-workspace-label",
     "@miorin/dsh-approval-inbox": "link:../dsh-approval-inbox",
     "@miorin/dsh-activity-hub": "link:../dsh-activity-hub",
     "@miorin/dsh-question-inbox": "link:../dsh-question-inbox",

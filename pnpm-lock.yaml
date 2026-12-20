@@ -30,8 +30,8 @@ importers:
         specifier: 0.1.4
         version: 0.1.4
       '@miorin/dsh-session-workspace-label':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: link:../dsh-session-workspace-label
+        version: link:../dsh-session-workspace-label
       '@miorin/dsh-watched-sessions':
         specifier: 0.1.7
         version: 0.1.7
@@ -253,10 +253,6 @@ packages:
     resolution: {integrity: sha512-n4Ns5ohCQdfi7+GoOx6Pec4burPbrPSTg5Ac9PvdfDLJg67HWCiiSnk/IxBZ6odNCe6Hlh3TRRk9zXpInfIq8Q==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
-  '@miorin/dsh-session-workspace-label@0.1.0':
-    resolution: {integrity: sha512-apxut1XjVmqPOpXSUbJchPZALCoPPPQpAOt11VhOja62B8GfikDTM79Cm9bficqlMPoPO5rUKLVuRsQksQyCdg==}
-    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
-
   '@miorin/dsh-watched-sessions@0.1.7':
     resolution: {integrity: sha512-UVDyexVHi+WORvOAK6U9h5cxFjYYUl/mJR+jyAYlcHruV6JXODv8SllItcWEuGEVX4AAU+IIm9PakALNL4VjGw==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
@@ -378,8 +374,6 @@ snapshots:
   '@miorin/dsh-session-draft@0.1.4': {}
 
   '@miorin/dsh-session-list-toggle@0.1.4': {}
-
-  '@miorin/dsh-session-workspace-label@0.1.0': {}
 
   '@miorin/dsh-watched-sessions@0.1.7': {}
 

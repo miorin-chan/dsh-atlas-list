@@ -14,7 +14,7 @@ plugins:
     spec: 0.1.4
     enabled: true
   - name: '@miorin/dsh-session-workspace-label'
-    spec: 0.1.0
+    spec: link:../dsh-session-workspace-label
     enabled: true
   - name: '@miorin/dsh-watched-sessions'
     spec: 0.1.7
